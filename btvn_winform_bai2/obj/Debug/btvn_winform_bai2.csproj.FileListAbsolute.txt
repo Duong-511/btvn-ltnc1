@@ -1,0 +1,11 @@
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\obj\Debug\btvn_winform_bai2.csproj.AssemblyReference.cache
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\obj\Debug\btvn_winform_bai2.Form1.resources
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\obj\Debug\btvn_winform_bai2.Properties.Resources.resources
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\obj\Debug\btvn_winform_bai2.csproj.GenerateResource.cache
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\obj\Debug\btvn_winform_bai2.csproj.CoreCompileInputs.cache
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\bin\Debug\btvn_winform_bai2.exe.config
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\bin\Debug\btvn_winform_bai2.exe
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\bin\Debug\btvn_winform_bai2.pdb
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\obj\Debug\btvn_winform_bai2.exe
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\obj\Debug\btvn_winform_bai2.pdb
+C:\Users\Mai\Documents\C#\New folder\btvn_winform_bai2\obj\Debug\btvn_winform_bai2.exe.config
